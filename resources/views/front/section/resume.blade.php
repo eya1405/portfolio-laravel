@@ -5,18 +5,7 @@
 
 <body class="resume-page">
 
-  <!-- ======= Header ======= -->
-  <header id="header" class="header d-flex align-items-center light-background sticky-top">
-    <div class="container-fluid d-flex align-items-center justify-content-between">
 
-      <a href="{{ url('/') }}" class="logo d-flex align-items-center">
-        <h1 class="sitename">EYA Najah</h1>
-      </a>
-
-     
-
-    </div>
-  </header>
 
   <main class="main">
 
@@ -85,18 +74,9 @@
   </main>
 
   <!-- ======= Footer ======= -->
-  <footer id="footer" class="footer light-background">
+  
 
-    <div class="container text-center">
-      <p>© Copyright <strong>eya najah</strong>. All Rights Reserved</p>
-    </div>
-
-  </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
-    <i class="bi bi-arrow-up-short"></i>
-  </a>
+ 
 
 
   <!-- Vendor JS Files -->

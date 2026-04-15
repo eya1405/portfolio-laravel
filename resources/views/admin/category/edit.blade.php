@@ -1,3 +1,4 @@
+
 @extends('admin.layout.layout')
 
 @section('content')
@@ -20,4 +21,5 @@
 
     <button class="btn btn-primary">Update</button>
 </form>
-@endsection
+@endsection---
+
