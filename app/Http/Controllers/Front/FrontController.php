@@ -8,11 +8,11 @@ use App\Models\Hero;
 class FrontController extends Controller
 {
     public function index()
-    {
-        $hero = Hero::first();
+{
+    $hero = Hero::query()->first();
 
-        return view('front.page.index', compact('hero'));
-    }
+    return view('front.page.index', compact('hero'));
+}
 
     public function about()
     {
@@ -39,8 +39,8 @@ class FrontController extends Controller
         return view('front.page.starter-page');
     }
 
-    public function portfolio()
+    public function certificate()
     {
-        return view('front.page.portfolio');
+        return view('front.page.certificate');
     }
 }

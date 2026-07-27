@@ -1,9 +1,9 @@
 @extends('front.layout.layout')
 
-@section('title', 'Portfolio')
+@section('title', 'Certificate')
 
 @section('content')
 
   <!-- Autres sections statiques -->
-  @include('front.section.portfolio')
+  @include('front.section.certificate')
 @endsection

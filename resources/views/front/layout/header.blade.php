@@ -6,28 +6,22 @@
 
     <!-- Logo -->
     <a href="{{ route('index') }}" class="logo">
-      <h1 class="sitename">Portfolio</h1>
+     
     </a>
 
-    <!-- Nav + Login -->
-    <div class="d-flex align-items-center gap-3">
-
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="{{ route('index') }}">Home</a></li>
-          <li><a href="{{ route('about') }}">About</a></li>
-          <li><a href="{{ route('resume') }}">Resume</a></li>
-          <li><a href="{{ route('services') }}">Services</a></li>
-          <li><a href="{{ route('portfolio') }}">Portfolio</a></li>
-          <li><a href="{{ route('contact') }}">Contact</a></li>
-        </ul>
-      </nav>
-
-      <a href="{{ route('login') }}" class="login">
-        <i class="bi bi-box-arrow-in-right fs-5"></i>
-      </a>
-
-    </div>
+    <!-- Nav -->
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="{{ route('index') }}" class="{{ request()->routeIs('index') ? 'active' : '' }}">Home</a></li>
+        <li><a href="{{ route('about') }}" class="{{ request()->routeIs('about') ? 'active' : '' }}">About</a></li>
+        <li><a href="{{ route('resume') }}" class="{{ request()->routeIs('resume') ? 'active' : '' }}">Resume</a></li>
+        <li><a href="{{ route('services') }}" class="{{ request()->routeIs('services') ? 'active' : '' }}">Services</a></li>
+        <li><a href="{{ route('certificate') }}" class="{{ request()->routeIs('certificate') ? 'active' : '' }}">Certificate</a></li>
+        <li><a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'active' : '' }}">Contact</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+    
 
   </div>
 </header>

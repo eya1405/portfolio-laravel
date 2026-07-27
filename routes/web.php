@@ -7,12 +7,14 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\HeroController;
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\Admin\ProductController;
+use App\Http\Controllers\ContactController;
+
 
 // FRONT ROUTES
 Route::get('/', [FrontController::class, 'index'])->name('index');
 Route::get('/about', [FrontController::class, 'about'])->name('about');
 Route::get('/services', [FrontController::class, 'services'])->name('services');
-Route::get('/portfolio', [FrontController::class, 'portfolio'])->name('portfolio');
+Route::get('/certificate', [FrontController::class, 'certificate'])->name('certificate');
 Route::get('/resume', [FrontController::class, 'resume'])->name('resume');
 Route::get('/contact', [FrontController::class, 'contact'])->name('contact');
 Route::get('/starter-page', [FrontController::class, 'starterPage'])->name('starter-page');
@@ -38,9 +40,13 @@ Route::middleware('auth')
         Route::resource('hero', HeroController::class);
         Route::resource('category', CategoryController::class);
         Route::resource('product', ProductController::class);
+        Route::post('/contact/send', [ContactController::class, 'send'])
+    ->name('contact.send');
     });
-    Route::post('/contact', function () {
-    return back()->with('success', 'Message sent successfully!');
-})->name('contact.send');
+    Route::get('/contact', [FrontController::class, 'contact'])
+    ->name('contact');
+
+Route::post('/contact', [ContactController::class, 'send'])
+    ->name('contact.send');
 
 require __DIR__.'/auth.php';
