@@ -4,7 +4,7 @@ nixPkgs = ["nodejs", "php82", "php82Packages.composer"]
 [phases.install]
 cmds = [
   "composer install --optimize-autoloader --no-dev",
-  "npm install"
+  "npm install && npm run dev"
 ]
 
 [phases.build]
